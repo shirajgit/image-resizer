@@ -234,8 +234,8 @@ export default function Page() {
 
       {/* ===== REQUIRED: your real name + email ===== */}
       <footer className="contact">
-        Built by <span className="name">YOUR FULL NAME</span> ·{" "}
-        <a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a>
+        Built by <span className="name">Shiraj Mujawar</span> ·{" "}
+        <a href="mailto:shirajmujawar03@gmail.com">Shirajmujawar03@gmail.com</a>
       </footer>
     </div>
   );
