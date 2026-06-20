@@ -1,4 +1,4 @@
-# Form Upload Kit
+# Hero resizer
 
 A free, privacy-first tool to resize a **photo or signature** to the exact pixel size **and** KB limit that government, exam, and passport forms demand — all in your browser. Nothing is ever uploaded to a server.
 
